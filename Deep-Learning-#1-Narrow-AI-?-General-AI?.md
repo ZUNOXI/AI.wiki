@@ -12,7 +12,7 @@ IT 업계 종사자라면 생각해 볼만한 AI의 개론적인 부분에 대�
 
 
 
-1. Narrow AI vs General AI
+# 1. Narrow AI vs General AI
 
 
 
@@ -69,13 +69,6 @@ Narrow AI 즉, 좁은 관점의 인공지능은 딥러닝 모델을 응용한 �
 
 
 링크의 글을 참고하시길 바랍니다 :) : https://hackernoon.com/general-vs-narrow-ai-3d0d02ef3e28
-
-
-General vs Narrow AI
-
-Narrow AI is where we have been. General AI is where we are going. Narrow AI refers to AI which is able to handle just one particular task. A spam filtering tool, or a recommended playlist from Spotify, or even a self-driving car — all of which are sophist
-
-hackernoon.com
 
 
 반면, 우리가 흔히 아이로봇, 매트릭스에서 봤던 만능 사고하고 감정을 느끼는 인공지능 로봇들은 General AI 입니다.
@@ -138,7 +131,7 @@ hackernoon.com
 
 
 
-2. 인공지능, 머신러닝, 딥러닝 도대체 무슨 차이지?
+# 2. 인공지능, 머신러닝, 딥러닝 도대체 무슨 차이지?
 
 
 
@@ -263,7 +256,7 @@ Parameter의 값을 개발자가 적절히 세팅하여 모델의 정확도를 �
 
 
 
-3. 왜 갑자기 모두 딥러닝을 외치는 걸까??
+# 3. 왜 갑자기 모두 딥러닝을 외치는 걸까??
 
 
 
